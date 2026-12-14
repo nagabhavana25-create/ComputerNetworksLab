@@ -16,6 +16,12 @@ This repository contains Computer Networks Lab experiments completed using Pytho
 - Server output screenshot
 - Client output screenshot
 
+### Experiment 4: TCP-Based Client–Server File Transfer
+- TCP server program
+- TCP client program
+- Server output screenshot
+- Client output screenshot
+
 ## Tools Used
 - Python
 - Visual Studio Code
