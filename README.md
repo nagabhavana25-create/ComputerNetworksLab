@@ -1,8 +1,16 @@
 # Computer Networks Lab
 
-This repository contains Computer Networks Lab experiments completed using Python.
+This repository contains Computer Networks Lab experiments completed using Python and network commands.
 
 ## Experiments
+
+### Experiment 1: Network Commands and Troubleshooting
+- Basic IP configuration
+- Detailed IP configuration
+- Ping connectivity tests
+- DNS lookup
+- Tracing network route
+- MAC address display
 
 ### Experiment 2: DNS-Based Client–Server Application
 - DNS server program
@@ -24,7 +32,7 @@ This repository contains Computer Networks Lab experiments completed using Pytho
 
 ## Tools Used
 - Python
+- Windows Command Prompt
 - Visual Studio Code
 - GitHub
-
 
